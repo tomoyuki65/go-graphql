@@ -1,0 +1,13 @@
+services:
+  graphql:
+    container_name: go-graphql
+    build:
+      context: .
+      dockerfile: ./docker/local/go/Dockerfile
+    command: air -c .air.toml
+    volumes:
+      - ./src:/go/src
+    ports:
+      - "8080:8080"
+    tty: true
+    stdin_open: true
