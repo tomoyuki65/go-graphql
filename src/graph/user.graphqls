@@ -1,0 +1,20 @@
+# カスタムスカラーを利用
+scalar Int64
+scalar DateTime
+
+# ユーザー
+type User {
+  id: Int64!
+  uid: String!
+  last_name: String!
+  first_name: String!
+  email: String!
+  created_at: DateTime!
+  updated_at: DateTime!
+  deleted_at: DateTime
+}
+
+# Queryにフィールドを追加
+extend type Query {
+  user(uid: String!): User
+}

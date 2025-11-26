@@ -4,4 +4,12 @@ package graph
 //
 // It serves as dependency injection for your app, add any dependencies you require here.
 
-type Resolver struct{}
+import (
+	"go-graphql/internal/client/user"
+	"go-graphql/internal/logger"
+)
+
+type Resolver struct {
+	Logger     logger.Logger
+	UserClient user.UserClient
+}

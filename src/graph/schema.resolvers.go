@@ -10,28 +10,14 @@ import (
 	"go-graphql/graph/model"
 )
 
-// CreateTodo is the resolver for the createTodo field.
-func (r *mutationResolver) CreateTodo(ctx context.Context, input model.NewTodo) (*model.Todo, error) {
-	panic(fmt.Errorf("not implemented: CreateTodo - createTodo"))
+// UpdateSample is the resolver for the updateSample field.
+func (r *mutationResolver) UpdateSample(ctx context.Context, input model.SampleInput) (string, error) {
+	panic(fmt.Errorf("not implemented: UpdateSample - updateSample"))
 }
 
-// Todos is the resolver for the todos field.
-func (r *queryResolver) Todos(ctx context.Context) ([]*model.Todo, error) {
-	// Todoを作成
-	todo := &model.Todo{
-		ID:   "T00001",
-		Text: "タスク１",
-		Done: false,
-		User: &model.User{
-			ID:   "xxxx-xxxx-0001",
-			Name: "田中太郎",
-		},
-	}
-
-	// 戻り値の設定
-	todos := []*model.Todo{todo}
-
-	return todos, nil
+// GetSample is the resolver for the getSample field.
+func (r *queryResolver) GetSample(ctx context.Context) (string, error) {
+	panic(fmt.Errorf("not implemented: GetSample - getSample"))
 }
 
 // Mutation returns MutationResolver implementation.

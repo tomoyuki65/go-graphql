@@ -1,5 +1,8 @@
 FROM golang:1.25.4-alpine3.21
 
+# タイムゾーン設定
+ENV TZ=Asia/Tokyo
+
 WORKDIR /go/src
 
 COPY ./src .

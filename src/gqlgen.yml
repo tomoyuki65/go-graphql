@@ -155,5 +155,9 @@ models:
       - github.com/99designs/gqlgen/graphql.Int32
   Int64:
     model:
-      - github.com/99designs/gqlgen/graphql.Int
+      # graphql.Intは不要なのでコメントアウト
+      # - github.com/99designs/gqlgen/graphql.Int
       - github.com/99designs/gqlgen/graphql.Int64
+  # 日付項目用のカスタムスカラーを定義
+  DateTime:
+    model: go-graphql/graph/scalars.DateTime

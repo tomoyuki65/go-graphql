@@ -3,7 +3,7 @@ services:
     container_name: go-graphql
     build:
       context: .
-      dockerfile: ./docker/local/go/Dockerfile
+      dockerfile: ./deploy/docker/local/Dockerfile
     command: air -c .air.toml
     volumes:
       - ./src:/go/src
